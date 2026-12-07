@@ -8,7 +8,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-# Data directory for SQLite
-VOLUME /app/data
+# SQLite data lives in /app/data; attach a Railway Volume at this path for persistence.
+RUN mkdir -p /app/data
 
 CMD ["python", "-m", "mochi.main"]
