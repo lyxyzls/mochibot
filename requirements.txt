@@ -1,5 +1,5 @@
 # Core
-openai>=1.59.5
+openai==1.59.5
 anthropic>=0.39.0
 python-telegram-bot>=21.0
 
